@@ -42,6 +42,8 @@ int handle_key_options(char *options);
 int handle_migration_key_options(char *options);
 int handle_pid_options(char *options);
 int handle_tpmstate_options(char *options);
+struct ctrlchannel;
+int handle_ctrlchannel_options(char *options, struct ctrlchannel **cc);
 
 #endif /* _SWTPM_COMMON_H_ */
 
