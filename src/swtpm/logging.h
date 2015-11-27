@@ -38,6 +38,8 @@
 #ifndef _SWTPM_LOGGING_H
 #define _SWTPM_LOGGING_H
 
+#include <unistd.h> /* STD???_FILENO */
+
 int log_init(const char *filename);
 int log_init_fd(int fd);
 int logprintf(int fd, const char *format, ...);
