@@ -38,10 +38,9 @@
 #ifndef _SWTPM_OPTIONS_H
 #define _SWTPM_OPTIONS_H
 
+
 #include <stdbool.h>
-#if defined __FreeBSD__
-# include <sys/stat.h>
-#endif
+#include <sys/stat.h> /* FreeBSD for mode_t */
 
 enum OptionType {
     OPT_TYPE_STRING,
