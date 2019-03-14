@@ -38,11 +38,14 @@
 #ifndef _SWTPM_UTILS_H_
 #define _SWTPM_UTILS_H_
 
+#include "config.h"
+
 #include <signal.h>
 
 #include <libtpms/tpm_library.h>
 
 #define min(a,b) ((a) < (b) ? (a) : (b))
+#define ARRAY_LEN(a) (sizeof(a) / sizeof((a)[0]))
 
 typedef void (*sighandler_t)(int);
 
