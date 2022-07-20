@@ -41,7 +41,10 @@
 #include "config.h"
 
 #include <signal.h>
+#include <stdbool.h>
 #include <sys/uio.h>
+
+#include <glib.h>
 
 #include <libtpms/tpm_library.h>
 
@@ -71,5 +74,12 @@ ssize_t write_full(int fd, const void *buffer, size_t buflen);
 ssize_t writev_full(int fd, const struct iovec *iov, int iovcnt);
 
 ssize_t read_eintr(int fd, void *buffer, size_t buflen);
+
+int json_get_submap_value(const char *json_input, const char *field_name,
+                          const char *field_name2, char **value);
+
+ssize_t strv_strncmp(const gchar *const*str_array, const gchar *s, size_t n);
+
+gboolean strv_contains_all(const gchar *const*haystack, const gchar *const*needles);
 
 #endif /* _SWTPM_UTILS_H_ */
